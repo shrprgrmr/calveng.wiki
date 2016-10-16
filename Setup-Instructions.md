@@ -1,4 +1,4 @@
-_Note: These may be incomplete, esp. at the step of moving cloned files to your Django env._
+_Note: These may be incomplete, esp. at the step of moving cloned files to your Django env.
 To build the calveng.io development environment:
 
 1. Install python (the latest revision of version 3). [Download Python](https://www.python.org/downloads/)
@@ -19,7 +19,7 @@ To build the calveng.io development environment:
     1. On Windows (cmd): ``` Scripts/activate ```
 
 1. Install django.
-``` pip install django ```
+``` pip install django ``` Note on virtualenv: django is only installed to your activated virtualenv, not globally on the drive.
 
 1. Create a new django project (while still in the newly created calveng virtualenv)
   1. cd into the calveng/bin directory
