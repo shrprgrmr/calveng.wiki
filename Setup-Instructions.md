@@ -34,6 +34,6 @@ To build the calveng.io development environment:
 
 1. Install git if you don't already have it installed. [Download Git](https://git-scm.com/downloads)
 
-1. Clone the git repo https://github.com/shrprgrmr/calveng ``` git clone https://github.com/shrprgrmr/calveng ```
+1. Clone the git repo  ``` git clone https://github.com/shrprgrmr/calveng ```
 
 1. Move the blog app files into the virtualenv and django project where applicable
