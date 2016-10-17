@@ -36,7 +36,7 @@ To build the calveng.io development environment:
 
 1. Clone the git repo  ``` git clone https://github.com/shrprgrmr/calveng ```
 
-1. Install the dependencies available via pip using the requirements.txt file from the repo
+1. Install the dependencies available via pip using the requirements.txt file from the repo: 
 ```pip install -r requirements.txt```
 
 1. Move the blog app files into the virtualenv and django project where applicable
